@@ -43,7 +43,7 @@
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.2.4",
     "@octokit/rest": "^22.0.1",
-    "@semantic-release/commit-analyzer": "^13.0.1",
+    "@semantic-release/commit-analyzer": "^14.0.0",
     "@semantic-release/release-notes-generator": "^14.1.1",
     "semantic-release": "^26.0.2"
   },
